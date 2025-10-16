@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>代理介绍</title>
+    <link rel="icon" type="image/png" href="favicon.ico" />
+    <style>
+      body {
+        font-family: "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(120deg, #e0ffe0 0%, #f2f2f2 100%);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+      }
+      .container {
+        width: 700px;
+        max-width: 95vw;
+        min-height: 700px;
+        margin-top: 40px;
+        border-radius: 18px;
+        box-shadow: 0 8px 32px rgba(60, 180, 120, 0.13),
+          0 1.5px 6px rgba(0, 0, 0, 0.08);
+        background: #fff;
+        padding: 32px 28px 24px 28px;
+        box-sizing: border-box;
+        overflow-y: auto;
+      }
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 28px;
+      }
+      .logo-title {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .logo-title span {
+        font-size: 1.35em;
+        font-weight: bold;
+        color: #07c160;
+        letter-spacing: 1px;
+      }
+      .agent-btn {
+        background: linear-gradient(90deg, #4caf50 0%, #07c160 100%);
+        color: #fff;
+        padding: 10px 28px;
+        border: none;
+        border-radius: 22px;
+        font-size: 17px;
+        font-weight: bold;
+        text-decoration: none;
+        box-shadow: 0 2px 8px rgba(7, 193, 96, 0.12);
+        transition: background 0.3s, box-shadow 0.3s;
+        cursor: pointer;
+        outline: none;
+      }
+      .agent-btn:hover {
+        background: linear-gradient(90deg, #07c160 0%, #4caf50 100%);
+        box-shadow: 0 4px 16px rgba(7, 193, 96, 0.18);
+      }
+      .content {
+        border: 1.5px dashed #e0e0e0;
+        padding: 22px 18px;
+        background-color: #f9fdfb;
+        border-radius: 12px;
+        margin-bottom: 24px;
+      }
+      .notice {
+        color: #07c160;
+        font-weight: bold;
+        font-size: 1.1em;
+        margin-bottom: 10px;
+      }
+      .content p {
+        margin: 5px 0 10px 0;
+        color: #444;
+        font-size: 15px;
+      }
+      .steps {
+        color: #ff9800;
+        font-weight: bold;
+        margin-top: 18px;
+        margin-bottom: 8px;
+        font-size: 1em;
+      }
+      ul {
+        margin: 0 0 18px 18px;
+        padding: 0;
+        color: #555;
+        font-size: 15px;
+      }
+      ul li {
+        margin-bottom: 6px;
+        line-height: 1.7;
+      }
+      .price-table-title {
+        color: #e91e63;
+        font-weight: bold;
+        margin-top: 28px;
+        font-size: 17px;
+        letter-spacing: 1px;
+      }
+      /* 表格样式保持原样 */
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+        font-size: 14px;
+      }
+      table th,
+      table td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: center;
+      }
+      table th {
+        background-color: #4caf50;
+        color: white;
+      }
+      .type-cell {
+        font-weight: bold;
+        color: red;
+      }
+      /* 其他信息样式 */
+      .footer-info {
+        margin-top: 32px;
+        font-size: 0.98em;
+        line-height: 1.7em;
+        color: #333;
+        border-top: 1px dashed #ddd;
+        padding-top: 14px;
+        background: #f7f7f7;
+        border-radius: 8px;
+      }
+      .footer-info ul {
+        margin: 0;
+        padding-left: 0;
+        list-style-position: inside;
+        text-align: center;
+      }
+      .footer-info li {
+        margin-bottom: 8px;
+        font-size: 1em;
+        color: #333;
+      }
+      @media (max-width: 800px) {
+        .container {
+          padding: 12px 4vw;
+          min-width: unset;
+        }
+        .header {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header with icons -->
+      <div class="header">
+        <div class="logo-title">
+          <span>代理介绍</span>
+        </div>
+        <a
+          class="agent-btn"
+          href="https://work.weixin.qq.com/ca/cawcdec3eb10ee78d2"
+          target="_blank"
+          >成为代理</a
+        >
+      </div>
+      <!-- Notice Section -->
+      <div class="content">
+        <p class="notice">📌 平台说明</p>
+        <p>
+          本站平台价格低于市场价，此价格仅仅只是Meiyu普通代理拿货价格，只有代理才能享受内部价，除代理以外不对外开放！
+        </p>
+      </div>
+      <!-- Price Notice Section -->
+      <div class="steps">📌 证书价格：</div>
+      <ul>
+        <li>价格随市场波动，本站会低于市场价5-30元</li>
+        <li>想要成为代理，点击最上方的“成为代理”按钮联系售后客服！</li>
+      </ul>
+      <!-- Price Table -->
+      <div class="price-table-title">苹果证书价格表：</div>
+      <table>
+        <tr>
+          <th>类型</th>
+          <th>ipad(秒出)</th>
+          <th>审核</th>
+          <th>秒出</th>
+        </tr>
+        <tr>
+          <td class="type-cell">摆烂版（无售后）</td>
+          <td>3元/个</td>
+          <td>9元/个</td>
+          <td>14/个</td>
+        </tr>
+        <tr>
+          <td class="type-cell">躺平版（售后30天）</td>
+          <td>无</td>
+          <td>11元/个</td>
+          <td>17.5元/个</td>
+        </tr>
+        <tr>
+          <td class="type-cell">标准版（售后90天）</td>
+          <td>无</td>
+          <td>15元/个</td>
+          <td>20元/个</td>
+        </tr>
+        <tr>
+          <td class="type-cell">加强版（售后180天）</td>
+          <td>无</td>
+          <td>18元/个</td>
+          <td>30元/个</td>
+        </tr>
+        <tr>
+          <td class="type-cell">稳定版（售后330天）</td>
+          <td>10元/个</td>
+          <td>23元/个</td>
+          <td>32.5元/个</td>
+        </tr>
+      </table>
+      <div class="price-table-title">其他类价格表：</div>
+      <table>
+        <tr>
+          <th>类型</th>
+          <th>普通款</th>
+          <th>进阶款</th>
+          <th>旗舰款</th>
+        </tr>
+        <tr>
+          <td class="type-cell">安卓功能v</td>
+          <td>11元/个</td>
+          <td>13元/个</td>
+          <td>15元/个</td>
+        </tr>
+      </table>
+      <table>
+        <tr>
+          <th>类型</th>
+          <th>价格</th>
+        </tr>
+        <tr>
+          <td class="type-cell">安卓美化功能v</td>
+          <td>17元/个</td>
+        </tr>
+        <tr>
+          <td class="type-cell">时光云月卡</td>
+          <td>4元/个</td>
+        </tr>
+        <tr>
+          <td class="type-cell">商城内还有许多商品</td>
+          <td>认准唯一客服Meiyu</td>
+        </tr>
+      </table>
+      <!-- 其他信息 -->
+      <div class="footer-info">
+        <ul>
+          <li>
+            本站商品比较多，定制只是一部分，还有更多商品代理全部享受低价购买！
+          </li>
+          <li>
+            证书售后期内提供免费补签更新服务，过售后如果掉签则需要重新购买。
+          </li>
+          <li>其他不懂的问题可点击成为代理咨询。</li>
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>
